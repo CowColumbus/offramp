@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Paper Bot</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://api.kraken.com https://api.exchange.coinbase.com">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#0f4c5c">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Paper Bot">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:Overpass;src:url(../vendor/overpass.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12292f);--ink:light-dark(#17252a,#eef5f3);--mut:light-dark(#53656b,#a3bbbd);--line:light-dark(#dbe2e0,#29464d);--soft:light-dark(#eff4f1,#1b373e);--up:light-dark(#0b6e80,#6fd0dd);--down:light-dark(#c42a16,#ff7a66)}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:560px;background:var(--bg);color:var(--ink);font:16px/1.45 Overpass,"Segoe UI",sans-serif;padding:calc(18px + env(safe-area-inset-top)) 16px calc(32px + env(safe-area-inset-bottom));font-variant-numeric:tabular-nums}
+h1,h2,p{margin:0}h1{font-size:28px;font-weight:900;letter-spacing:-.02em}h2{font-size:19px;margin:30px 0 8px}
+.m{color:var(--mut);font-size:14px}.big{font-size:44px;font-weight:900;line-height:1.1;letter-spacing:-.02em;margin-top:18px}
+.up{color:var(--up)}.down{color:var(--down)}
+.row{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid var(--line)}.row>:last-child{text-align:right;white-space:nowrap}
+.call{background:var(--soft);border-radius:14px;padding:14px;margin-top:18px}.call b{font-size:18px}
+button{font:inherit;font-weight:600;color:inherit;background:var(--soft);border:0;border-radius:12px;min-height:46px;padding:0 16px;margin:24px 8px 0 0;cursor:pointer}
+:focus-visible{outline:3px solid var(--down);outline-offset:2px}
+</style></head><body>
+<h1>Paper Bot</h1><p class="m" id="when" role="status">Getting prices…</p>
+<main id="out"></main>
+<button id="again">Refresh</button><button id="reset">Start over</button>
+<p class="m" style="margin-top:20px">Fake money only. This page can't place real orders. Closing it is fine: next time you open it, it works through every day you missed using real prices.</p>
+<script src="engine.js"></script><script src="page.js"></script></body></html>

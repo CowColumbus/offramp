@@ -34,4 +34,16 @@ Read it with care:
 - BTC and ETH are two coins that survived. Taxes are not counted.
 - Past results do not mean it will make money from here.
 
-Tests: `python3 -m unittest`
+## Phone page
+`index.html` is the same bot as a web page. Once this folder is on GitHub Pages, open `/cryptobot/` in Safari, tap Share, then Add to Home Screen.
+
+It doesn't need to stay open. Each time you open it, it downloads real prices from Kraken and Coinbase and works through every day since you started. Only the start date, the starting amount and finished TJR-style trades are saved on the phone. A run can go back about 670 days.
+
+## TJR-style test account
+A separate fake account on the phone page. It never affects the trend bot.
+
+The rules come from other people's notes on TJR's strategy, not from TJR: price takes out yesterday's, Asia's or London's high or low between 9:30 and 11:30 am New York time, breaks 5-minute structure the other way, then pulls back into a fair value gap. The stop goes past the sweep, the target is twice the risk, and each trade risks 1%.
+
+On BTC and ETH from January 2023 to November 2026 these rules returned about -3% before costs, -17% at 0.10% per round trip and -76% at the 0.90% this bot assumes. TJR also uses judgment that fixed rules can't copy.
+
+Tests: `python3 -m unittest` in this folder, and `node --test test_engine.js`
