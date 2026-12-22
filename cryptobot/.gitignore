@@ -1,0 +1,4 @@
+data/
+paper_state.json
+paper_log.csv
+__pycache__/
